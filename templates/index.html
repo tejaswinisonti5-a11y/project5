@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Password Strength Checker</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1>🔐 Password Strength Checker</h1>
+
+    <div class="password-box">
+
+        <input 
+        type="password" 
+        id="password"
+        placeholder="Enter your password">
+
+        <button onclick="togglePassword()">
+            Show
+        </button>
+
+    </div>
+
+
+    <div class="meter">
+
+        <div id="strength-bar"></div>
+
+    </div>
+
+
+    <h2 id="strength-text">
+        Password Strength: 
+    </h2>
+
+
+    <div class="result">
+
+        <h3 id = "percentage">
+            Strength: 0%
+        </h3>  
+
+        </ul>
+    
+            
+
+    </div>
+
+</div>
+
+
+<script src="{{ url_for('static', filename='script.js') }}"></script>
+
+</body>
+</html>

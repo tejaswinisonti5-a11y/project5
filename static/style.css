@@ -1,0 +1,151 @@
+body {
+
+    font-family: Arial, sans-serif;
+    background: #f2f5f9;
+
+}
+
+
+.container {
+
+    width: 400px;
+    margin: 80px auto;
+    background: white;
+    padding: 30px;
+    border-radius: 15px;
+    text-align: center;
+    box-shadow: 0 0 15px gray;
+
+}
+
+
+h1 {
+
+    color: #333;
+
+}
+
+
+.password-box {
+
+    display: flex;
+    gap: 10px;
+
+}
+
+
+input {
+
+    flex: 1;
+    padding: 12px;
+    font-size: 16px;
+
+}
+
+
+button {
+
+    padding: 12px;
+    cursor: pointer;
+
+}
+
+
+.meter {
+
+    height: 20px;
+    background: #ddd;
+    margin-top: 20px;
+    border-radius: 10px;
+
+}
+
+
+#strength-bar {
+
+    height: 100%;
+    width: 0%;
+    border-radius: 10px;
+
+}
+
+
+#strength-text {
+
+    margin-top: 20px;
+
+}
+
+
+li {
+
+    text-align: left;
+    margin: 8px;
+
+}
+/* Smooth animation for strength bar */
+
+#strength-bar {
+
+    transition: width 0.5s ease-in-out, background 0.5s ease;
+
+}
+
+
+/* Container animation */
+
+.container {
+
+    animation: slideIn 0.8s ease;
+
+}
+
+
+@keyframes slideIn {
+
+    from {
+
+        opacity: 0;
+        transform: translateY(-40px);
+
+    }
+
+    to {
+
+        opacity: 1;
+        transform: translateY(0);
+
+    }
+
+}
+
+
+/* Input focus animation */
+
+input:focus {
+
+    outline: none;
+    border: 2px solid #4CAF50;
+    transition: 0.3s;
+
+}
+
+
+/* Button hover effect */
+
+button {
+
+    background: #333;
+    color: white;
+    border: none;
+    border-radius: 5px;
+
+}
+
+
+button:hover {
+
+    transform: scale(1.05);
+    transition: 0.3s;
+
+}
